@@ -1,0 +1,4 @@
+model_name,architecture,total_parameters,training_time_seconds,epochs_trained,test_loss,test_accuracy,test_precision,test_recall,test_f1
+lstm,LSTM,1329473,79.34,4,0.3256,0.8631,0.8594,0.8682,0.8638
+bilstm,BILSTM,1378945,118.42,4,0.3249,0.8654,0.875,0.8525,0.8636
+gru,GRU,1317313,81.34,4,0.3416,0.862,0.8646,0.8585,0.8615

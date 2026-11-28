@@ -1,0 +1,96 @@
+{
+  "correct_samples": [
+    {
+      "index": 0,
+      "true_label": 0,
+      "true_sentiment": "Negative",
+      "predicted_label": 0,
+      "predicted_sentiment": "Negative",
+      "confidence": 0.9313067197799683,
+      "review_text": "this movie was so stupid i could not bare to watch the rest of this movie to think that the spoiled bitch suggested to see other people then walks right into another relationship 5 minutes after the <UNK> was made i really felt sorry for the guy but then again for a guy like that to even consider letting his fianc\u00e9 see other people to go along with her grand idea well i'm sorry but he deserved what he got and she was definitely not the best fish in the sea either he can do way way way better she had no tits to <UNK> no nothing and you had to have known that she wanted this right from the start 5 years how on earth did they last that long"
+    },
+    {
+      "index": 1,
+      "true_label": 0,
+      "true_sentiment": "Negative",
+      "predicted_label": 0,
+      "predicted_sentiment": "Negative",
+      "confidence": 0.991913914680481,
+      "review_text": "first of all the whole idea of <UNK> a classic such as psycho is nothing short of ludicrous a lot of time and effort was wasted here i am sure they are smart enough to know that they could not improve on the original so they must have had a tribute to alfred hitchcock on their minds however the idea that began as a well <UNK> tribute results in being a slap in the face to the horror master this movie is poorly produced poorly acted and unnecessary to begin with the original classic stands well on it's own even after 40 years the event of <UNK> returning from the grave and coming after the people responsible for this piece of trash is unlikely but if i were them i would sleep with one eye open just in case don't waste your time"
+    },
+    {
+      "index": 2,
+      "true_label": 0,
+      "true_sentiment": "Negative",
+      "predicted_label": 0,
+      "predicted_sentiment": "Negative",
+      "confidence": 0.9756467938423157,
+      "review_text": "with several name actors lance <UNK> david warner joe don baker why was <UNK> combs given the lead <UNK> would have been a perfect fit for the lead as would warner baker or even others in the movie such as charles <UNK> combs was miscast in this and did a poor job of it everything he did seemed fake or contrived br br the script is poor meaning that if lance <UNK> or another had the lead role he might have saved the film removed it from my waste of time category but it still would have been a bad movie the screen play was completely lacking the director should have recognized this and helped the movie along"
+    },
+    {
+      "index": 3,
+      "true_label": 1,
+      "true_sentiment": "Positive",
+      "predicted_label": 1,
+      "predicted_sentiment": "Positive",
+      "confidence": 0.9344092011451721,
+      "review_text": "<UNK> deservedly gets a lot of mention for the famous heist scene and indeed that scene deserves all the credit it gets it's a masterful piece of suspense character interaction and photography but <UNK> isn't just this one scene every scene in the film is as masterfully put together and as a whole the film is not only taught with suspense plot and character but an <UNK> told moral tale that set the scene for film <UNK> for years to come br br <UNK> and technically the heist sequence may be the most impressive scene of the film but for me it's the final scene that holds the most power tony le <UNK> drive towards redemption"
+    },
+    {
+      "index": 4,
+      "true_label": 1,
+      "true_sentiment": "Positive",
+      "predicted_label": 1,
+      "predicted_sentiment": "Positive",
+      "confidence": 0.9709145426750183,
+      "review_text": "a very different jerry lewis film not like all those more famous films that everybody knows lewis deals with the difficult task of <UNK> ii and national <UNK> in germany in a rather unconventional way but even more interesting and important he does it in a very un american way and as with so many things in the world and especially in the film industry un american means more sophisticated more subtle more intelligent or simply better that is the reason why the film was no success in the us but a very great success in europe br br all in all jerry lewis has <UNK> by this movie that he is able to do much more than simple slapstick comedy"
+    }
+  ],
+  "incorrect_samples": [
+    {
+      "index": 8,
+      "true_label": 0,
+      "true_sentiment": "Negative",
+      "predicted_label": 1,
+      "predicted_sentiment": "Positive",
+      "confidence": 0.6452522277832031,
+      "review_text": "a <UNK> <UNK> ain't this easy <UNK> on the other hand is a practical fellow who wants money power fame etc hence these two albeit were struggling to get a break into the film industry cannot get along given their different styles and approach to life this is very typical but what i like about the movie is that it says what an <UNK> would say in its total runtime in one scene what's new this movie takes a different angle to the film industry and how different people get into it there is always something different about <UNK> movies this one is different too it is way too slow for his standards in parts it drags one almost to sleep br br noticeable it is tough to notice anything other than in the first half of the movie i think this skin show was necessary for the dance sequences involved also looks like is a pro in <UNK> she is way too <UNK> almost like a <UNK> <UNK> baby is <UNK> as an actor with every movie i am sure his blood is paying off rich <UNK> the title song was really good the music overall was above average"
+    },
+    {
+      "index": 15,
+      "true_label": 0,
+      "true_sentiment": "Negative",
+      "predicted_label": 1,
+      "predicted_sentiment": "Positive",
+      "confidence": 0.7249789237976074,
+      "review_text": "i looked forward to spending part of my independence day weekend watching a good film about <UNK> this film was not it it was rather long drawn out dull and <UNK> too much time was spent exploring relationship with and not enough time was spent on his relationship with sally <UNK> the lady who played sally <UNK> <UNK> was absolutely awful her acting was so bad it was like watching an <UNK> <UNK> trying to <UNK> shakespeare her constant whining voice <UNK> the nerves <UNK> accent made <UNK> sound like an ignorant man rather than a genius relationship with his daughters and their feelings on slavery was also underdeveloped yet his <UNK> daughter's rebellion <UNK> is a key event late in the film the film was too long and the script lacked energy and excitement on the positive side the costumes were quite beautiful and greta <UNK> played the part of well if you want to watch a film about the revolutionary era and or <UNK> then watch it's much better than <UNK> in paris"
+    },
+    {
+      "index": 24,
+      "true_label": 1,
+      "true_sentiment": "Positive",
+      "predicted_label": 0,
+      "predicted_sentiment": "Negative",
+      "confidence": 0.7512973546981812,
+      "review_text": "game warden wanted me to throw it back i put up such a fight i decided to have it <UNK> br br <UNK> in the cast include buddy as bodyguard 1 he should have been a much bigger star antonio <UNK> as the arab he did go on to stardom on tv and in films arnold johnson has the right look as robert downey used his own voice instead because arnold couldn't remember some of his lines also downey realized that he could fill in any additional dialog jokes later on if he dubbed his lead actor br br the film does have some shortcomings the short run time is one i wish the beginning with the white board members would have been extended stan and allen garfield are outstanding the ending <UNK> to have been thrown together as if he just couldn't think of any more gags all in all this is one of the best low budget independent films of it's time a time when very few played outside of new york chicago san francisco and l a anyone who loves satire and comedy should see this at least twice <UNK> is ahead of and beyond it's time"
+    },
+    {
+      "index": 25,
+      "true_label": 1,
+      "true_sentiment": "Positive",
+      "predicted_label": 0,
+      "predicted_sentiment": "Negative",
+      "confidence": 0.9381289482116699,
+      "review_text": "i think this show is awesome i love it and i love <UNK> not in a romantic kind of way but if i was there i would totally support <UNK> like <UNK> did and the other girls yeah i mean if they're why don't you want to fight them back <UNK> is the only who have guts to confront people and say what he thinks not just stay and suck it <UNK> 100 i love <UNK> too because <UNK> like a normal girl who doesn't want to be with <UNK> and bugs and grass everywhere and sleep in a warm bed with servants i mean if you have the chance and the money why wouldn't you do that and <UNK> too <UNK> brought pizza and just like 2 or 3 people said thanks i mean he spend money"
+    },
+    {
+      "index": 27,
+      "true_label": 1,
+      "true_sentiment": "Positive",
+      "predicted_label": 0,
+      "predicted_sentiment": "Negative",
+      "confidence": 0.6239402294158936,
+      "review_text": "can this really be a troma movie some scenes almost have an a movie look the acting is generally competent the two leads and the nurse surrogate were especially good and i liked some of the <UNK> between the young <UNK> and <UNK> the scenes were smoothly edited the plot is coherent it's funny it has a hip original sound track br br it does have the usual troma gross outs and low humor but i don't think shakespeare would have minded so much in fact i think he might have gotten a few good laughs out of this br br it's a good dvd there is an alternate sound track with a very informative commentary by the director several deleted scenes and the usual collection of troma self <UNK> silliness br br i'm not going to tell you this was citizen kane but it is some pretty inspired low budget filmmaking"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lstm": {
+    "model_name": "lstm",
+    "architecture": "LSTM",
+    "total_parameters": 1329473,
+    "training_time_seconds": 79.34,
+    "epochs_trained": 4,
+    "test_loss": 0.3256,
+    "test_accuracy": 0.8631,
+    "test_precision": 0.8594,
+    "test_recall": 0.8682,
+    "test_f1": 0.8638
+  },
+  "bilstm": {
+    "model_name": "bilstm",
+    "architecture": "BILSTM",
+    "total_parameters": 1378945,
+    "training_time_seconds": 118.42,
+    "epochs_trained": 4,
+    "test_loss": 0.3249,
+    "test_accuracy": 0.8654,
+    "test_precision": 0.875,
+    "test_recall": 0.8525,
+    "test_f1": 0.8636
+  },
+  "gru": {
+    "model_name": "gru",
+    "architecture": "GRU",
+    "total_parameters": 1317313,
+    "training_time_seconds": 81.34,
+    "epochs_trained": 4,
+    "test_loss": 0.3416,
+    "test_accuracy": 0.862,
+    "test_precision": 0.8646,
+    "test_recall": 0.8585,
+    "test_f1": 0.8615
+  }
+}
